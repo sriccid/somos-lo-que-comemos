@@ -1,0 +1,922 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202605091712529LCNEO</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260509171252DZNNLV</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>SOMOS LO QUE COMEMOS</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Aprendemos, nos cuidamos y creamos nuestro RAP saludable</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>SILVIA RICO CID</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>📚 Etapa: Educación Primaria
+🎯 Nivel: 2º de Primaria
+🧩 Atención a la diversidad: alumnado NEAE + alumno TEA
+🌍 Idioma: Castellano</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778334430544</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>924e562e-5799-43c1-a57b-e7c802f84112</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>SOMOS LO QUE COMEMOS</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SOMOS LO QUE COMEMOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>SOMOS LO QUE COMEMOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SOMOS LO QUE COMEMOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>924e562e-5799-43c1-a57b-e7c802f84112</odePageId>
+      <odeBlockId>block-1778334597107-hfx05dz4r</odeBlockId>
+      <blockName>SOMOS LO QUE COMEMOS</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>924e562e-5799-43c1-a57b-e7c802f84112</odePageId>
+          <odeBlockId>block-1778334597107-hfx05dz4r</odeBlockId>
+          <odeIdeviceId>idevice-1778334597104-2f80camki</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><span style="font-family: 'courier new', courier, monospace; font-size: 24pt;"><em><strong>¡Aprendemos, nos cuidamos y creamos nuestro RAP saludable!</strong></em></span></p>
+<p><em><strong>  <img src="{{context_path}}/content/resources/Captura de pantalla 2026-05-09 a las 15.52.45.png" width="427" height="373" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></strong></em></p>
+<p style="text-align: center;"><span style="font-family: 'courier new', courier, monospace;"><em><strong>Año: 2026<br /> Pedagogía Terapéutica | 2º Primaria<br />SOMOS LO QUE COMEMOS.<br />TUToRA: SILVIA RICO CID</strong></em></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778334597104-2f80camki","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><span style=\"font-family: 'courier new', courier, monospace; font-size: 24pt;\"><em><strong>¡Aprendemos, nos cuidamos y creamos nuestro RAP saludable!</strong></em></span></p>\n<p><em><strong>  <img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-05-09 a las 15.52.45.png\" width=\"427\" height=\"373\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></strong></em></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'courier new', courier, monospace;\"><em><strong>Año: 2026<br /> Pedagogía Terapéutica | 2º Primaria<br />SOMOS LO QUE COMEMOS.<br />TUToRA: SILVIA RICO CID</strong></em></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778334862506-7ol1pfnch</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRESENTACIÓN DEL PROYECTO (Tarea 2.1.)</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN DEL PROYECTO (Tarea 2.1.)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>PRESENTACIÓN DEL PROYECTO (Tarea 2.1.)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN DEL PROYECTO (Tarea 2.1.)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778334862506-7ol1pfnch</odePageId>
+      <odeBlockId>block-1778334894621-kv13w2pbs</odeBlockId>
+      <blockName>NUESTRO PROYECTO</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778334862506-7ol1pfnch</odePageId>
+          <odeBlockId>block-1778334894621-kv13w2pbs</odeBlockId>
+          <odeIdeviceId>idevice-1778334894620-dq04ra4yr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li><span style="font-family: 'courier new', courier, monospace;"><strong>Título:</strong></span><br /><span style="font-family: 'courier new', courier, monospace; color: #000000; background-color: #000000;"><span style="background-color: #ffffff;"> SOMOS LO QUE COMEMOS.</span></span></li>
+<li><span style="font-family: 'courier new', courier, monospace;"><strong>Descripción:</strong></span><br /><span style="font-family: 'courier new', courier, monospace;">Este proyecto nace con la intención de que el alumnado descubra la importancia de la alimentación saludable a través de experiencias activas, inclusivas y motivadoras.Durante el proyecto investigaremos, jugaremos, resolveremos retos matemáticos, trabajaremos vocabulario, aprenderemos hábitos saludables y finalmente crearemos nuestro propio RAP.</span></li>
+</ul>
+<ul>
+<li><span style="font-family: 'courier new', courier, monospace;"><strong>Producto final:</strong></span><br /><span style="font-family: 'courier new', courier, monospace;">Creación y grabación colaborativa de un RAP sobre alimentación saludable.</span><span style="font-family: 'courier new', courier, monospace;"></span><span style="font-family: 'courier new', courier, monospace;"><img src="{{context_path}}/content/resources/ChatGPT Image 9 may 2026, 16_01_04.png" width="520" height="347" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></span></li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778334894620-dq04ra4yr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li><span style=\"font-family: 'courier new', courier, monospace;\"><strong>Título:</strong></span><br /><span style=\"font-family: 'courier new', courier, monospace; color: #000000; background-color: #000000;\"><span style=\"background-color: #ffffff;\"> SOMOS LO QUE COMEMOS.</span></span></li>\n<li><span style=\"font-family: 'courier new', courier, monospace;\"><strong>Descripción:</strong></span><br /><span style=\"font-family: 'courier new', courier, monospace;\">Este proyecto nace con la intención de que el alumnado descubra la importancia de la alimentación saludable a través de experiencias activas, inclusivas y motivadoras.Durante el proyecto investigaremos, jugaremos, resolveremos retos matemáticos, trabajaremos vocabulario, aprenderemos hábitos saludables y finalmente crearemos nuestro propio RAP.</span></li>\n</ul>\n<ul>\n<li><span style=\"font-family: 'courier new', courier, monospace;\"><strong>Producto final:</strong></span><br /><span style=\"font-family: 'courier new', courier, monospace;\">Creación y grabación colaborativa de un RAP sobre alimentación saludable.</span><span style=\"font-family: 'courier new', courier, monospace;\"></span><span style=\"font-family: 'courier new', courier, monospace;\"><img src=\"{{context_path}}/content/resources/ChatGPT Image 9 may 2026, 16_01_04.png\" width=\"520\" height=\"347\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></span></li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778335338507-kwr3xmwxs</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿QUÉ VAMOS A APRENDER?</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿QUÉ VAMOS A APRENDER?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778335338507-kwr3xmwxs</odePageId>
+      <odeBlockId>block-1778335343424-7d4xt0ffn</odeBlockId>
+      <blockName>VAMOS A APRENDER SOBRE...</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778335338507-kwr3xmwxs</odePageId>
+          <odeBlockId>block-1778335343424-7d4xt0ffn</odeBlockId>
+          <odeIdeviceId>idevice-1778335343423-0qlpxcrw7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/ChatGPT Image 9 may 2026, 16_06_17.png" width="1536" height="1024" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778335343423-0qlpxcrw7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/ChatGPT Image 9 may 2026, 16_06_17.png\" width=\"1536\" height=\"1024\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778335637402-4mjjtrxkw</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>SEGURIDAD DIGITAL</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SEGURIDAD DIGITAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778335637402-4mjjtrxkw</odePageId>
+      <odeBlockId>block-1778335642518-1ijn2dsuv</odeBlockId>
+      <blockName>Usamos la tecnología de forma segura (Tarea 2.3)</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778335637402-4mjjtrxkw</odePageId>
+          <odeBlockId>block-1778335642518-1ijn2dsuv</odeBlockId>
+          <odeIdeviceId>idevice-1778335642516-7il9ik4zn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/2.3. infografíaLicencias y seguridad.jpg" width="1587" height="2245" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778335642516-7il9ik4zn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/2.3. infografíaLicencias y seguridad.jpg\" width=\"1587\" height=\"2245\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778335768867-hmtly4yx8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>RECURSOS PARA APRENDER</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>RECURSOS PARA APRENDER</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778335836512-z7k0dvvyu</odePageId>
+  <odeParentPageId>page-1778335768867-hmtly4yx8</odeParentPageId>
+  <pageName>ALUMNADO</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ALUMNADO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778335836512-z7k0dvvyu</odePageId>
+      <odeBlockId>block-1778335839754-79eyr776f</odeBlockId>
+      <blockName>RECURSOS PARA CREAR NUESTRO RAP</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778335836512-z7k0dvvyu</odePageId>
+          <odeBlockId>block-1778335839754-79eyr776f</odeBlockId>
+          <odeIdeviceId>idevice-1778335839752-9u0jgbm93</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li><strong><span style="font-family: 'courier new', courier, monospace;">RECURSOS PARA TRABAJAR CON EL ALUMNADO:</span></strong></li>
+</ul>
+<p><span style="font-family: 'courier new', courier, monospace;">La herramienta usada ha sido Padlet. He creado una recopilación dirigida al alumnado donde incluyo:</span></p>
+<p><span style="font-family: 'courier new', courier, monospace;">✔ vídeos sobre alimentación saludable</span><br /><span style="font-family: 'courier new', courier, monospace;">✔ imágenes y pictogramas</span><br /><span style="font-family: 'courier new', courier, monospace;">✔ herramientas para crear el RAP (como Canva)</span><br /><span style="font-family: 'courier new', courier, monospace;">✔ recursos visuales y adaptados</span></p>
+<p><span style="font-family: 'courier new', courier, monospace;">Estos contenidos están directamente relacionados con la realización del producto final del proyecto.</span></p>
+<p><span style="font-family: 'courier new', courier, monospace;">🔗 Enlace PADLET: <a href="https://padlet.com/sriccid572/somos-lo-que-comemos-zjcw5mpweusid95y" title="">PADLET: SOMOS LO QUE COMEMOS</a></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778335839752-9u0jgbm93","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li><strong><span style=\"font-family: 'courier new', courier, monospace;\">RECURSOS PARA TRABAJAR CON EL ALUMNADO:</span></strong></li>\n</ul>\n<p><span style=\"font-family: 'courier new', courier, monospace;\">La herramienta usada ha sido Padlet. He creado una recopilación dirigida al alumnado donde incluyo:</span></p>\n<p><span style=\"font-family: 'courier new', courier, monospace;\">✔ vídeos sobre alimentación saludable</span><br /><span style=\"font-family: 'courier new', courier, monospace;\">✔ imágenes y pictogramas</span><br /><span style=\"font-family: 'courier new', courier, monospace;\">✔ herramientas para crear el RAP (como Canva)</span><br /><span style=\"font-family: 'courier new', courier, monospace;\">✔ recursos visuales y adaptados</span></p>\n<p><span style=\"font-family: 'courier new', courier, monospace;\">Estos contenidos están directamente relacionados con la realización del producto final del proyecto.</span></p>\n<p><span style=\"font-family: 'courier new', courier, monospace;\">🔗 Enlace PADLET: <a href=\"https://padlet.com/sriccid572/somos-lo-que-comemos-zjcw5mpweusid95y\" title=\"\">PADLET: SOMOS LO QUE COMEMOS</a></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778336248941-svq7r6org</odePageId>
+  <odeParentPageId>page-1778335768867-hmtly4yx8</odeParentPageId>
+  <pageName>DOCENTES</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DOCENTES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778336248941-svq7r6org</odePageId>
+      <odeBlockId>block-1778336251525-kum4oyoi7</odeBlockId>
+      <blockName>RECURSOS PARA LOS DOCENTES PARA CREAR NUESTRO RAP</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778336248941-svq7r6org</odePageId>
+          <odeBlockId>block-1778336251525-kum4oyoi7</odeBlockId>
+          <odeIdeviceId>idevice-1778336251524-1gwzja1ml</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong><span style="font-family: 'courier new', courier, monospace;">HERRAMIENTA DOCENTE:</span></strong></p>
+<p><span style="font-family: 'courier new', courier, monospace;">La herramienta seleccionada para tener todo en un "click" ha sido Symbaloo.</span></p>
+<p><span style="font-family: 'courier new', courier, monospace;">He elaborado una segunda recopilación dirigida a docentes, donde incluyo herramientas que utilizo en mi práctica diaria, como:</span></p>
+<p><span style="font-family: 'courier new', courier, monospace;">✔ las páginas educativas que vamos a utilizar para la creación de nuestro producto final (BLOQUE: RAP)</span><br /><span style="font-family: 'courier new', courier, monospace;">✔ recursos para atención a la diversidad (abajo a la izquierda)</span><br /><span style="font-family: 'courier new', courier, monospace;">✔ plataformas educativas más usadas en el día a día docente</span></p>
+<p><span style="font-family: 'courier new', courier, monospace;">Esta recopilación permite compartir experiencias y enriquecer la práctica docente.</span></p>
+<p><span style="font-family: 'courier new', courier, monospace;" title="">🔗 Enlace Symbaloo:<a href="https://www.symbaloo.com/shared/AAAAAbtYBSEAA41-5EO3Rg==">SYMBALOO: SOMOS LO QUE COMEMOS</a></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778336251524-1gwzja1ml","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong><span style=\"font-family: 'courier new', courier, monospace;\">HERRAMIENTA DOCENTE:</span></strong></p>\n<p><span style=\"font-family: 'courier new', courier, monospace;\">La herramienta seleccionada para tener todo en un \"click\" ha sido Symbaloo.</span></p>\n<p><span style=\"font-family: 'courier new', courier, monospace;\">He elaborado una segunda recopilación dirigida a docentes, donde incluyo herramientas que utilizo en mi práctica diaria, como:</span></p>\n<p><span style=\"font-family: 'courier new', courier, monospace;\">✔ las páginas educativas que vamos a utilizar para la creación de nuestro producto final (BLOQUE: RAP)</span><br /><span style=\"font-family: 'courier new', courier, monospace;\">✔ recursos para atención a la diversidad (abajo a la izquierda)</span><br /><span style=\"font-family: 'courier new', courier, monospace;\">✔ plataformas educativas más usadas en el día a día docente</span></p>\n<p><span style=\"font-family: 'courier new', courier, monospace;\">Esta recopilación permite compartir experiencias y enriquecer la práctica docente.</span></p>\n<p><span style=\"font-family: 'courier new', courier, monospace;\" title=\"\">🔗 Enlace Symbaloo:<a href=\"https://www.symbaloo.com/shared/AAAAAbtYBSEAA41-5EO3Rg==\">SYMBALOO: SOMOS LO QUE COMEMOS</a></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778336576169-vh9rpphs2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>NUESTRA AVENTURA: ORGANIZACIÓN</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>NUESTRA AVENTURA: ORGANIZACIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778336576169-vh9rpphs2</odePageId>
+      <odeBlockId>block-1778336584510-u396yigvg</odeBlockId>
+      <blockName>LÍNEA TEMPORAL DE LAS SESIONES</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778336576169-vh9rpphs2</odePageId>
+          <odeBlockId>block-1778336584510-u396yigvg</odeBlockId>
+          <odeIdeviceId>idevice-1778336584509-dum7kcm21</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/7.1. Línea temporal para la organización (1).jpg" width="800" height="2000" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778336584509-dum7kcm21","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/7.1. Línea temporal para la organización (1).jpg\" width=\"800\" height=\"2000\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778336919416-fqeziwlql</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRODUCTO FINAL (Tarea 4.1.)</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRODUCTO FINAL (Tarea 4.1.)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778336919416-fqeziwlql</odePageId>
+      <odeBlockId>block-1778336921354-aui43eir7</odeBlockId>
+      <blockName>CREAMOS NUESTRO RAP SALUDABLE</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778336919416-fqeziwlql</odePageId>
+          <odeBlockId>block-1778336921354-aui43eir7</odeBlockId>
+          <odeIdeviceId>idevice-1778336921352-ckpti0i52</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/ChatGPT Image 9 may 2026, 16_35_30.png" width="1536" height="1024" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778336921352-ckpti0i52","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/ChatGPT Image 9 may 2026, 16_35_30.png\" width=\"1536\" height=\"1024\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778337385732-3puuwjvpt</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿CÓMO NOS EVALUAMOS? (Tarea 8.1)</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿CÓMO NOS EVALUAMOS? (Tarea 8.1)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778337385732-3puuwjvpt</odePageId>
+      <odeBlockId>block-1778337435234-w8nm1len3</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778337385732-3puuwjvpt</odePageId>
+          <odeBlockId>block-1778337435234-w8nm1len3</odeBlockId>
+          <odeIdeviceId>idevice-1778337435233-eccg55a3g</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: left;"><strong><span style="font-family: 'courier new', courier, monospace;">EVALUACIÓN DEL PROYECTO: “SOMOS LO QUE COMEMOS”</span></strong><br /><span style="font-family: 'courier new', courier, monospace;">Durante esta Situación de Aprendizaje utilizaré diferentes técnicas e instrumentos de evaluación con el objetivo de recoger información desde distintas perspectivas, favoreciendo una evaluación global, inclusiva y ajustada a las características de mi alumnado.</span></p>
+<p><span style="font-family: 'courier new', courier, monospace;">Dado que trabajo con alumnado de 2º de Primaria, incluyendo alumnado con necesidades específicas de apoyo educativo y un alumno con TEA, combinaré instrumentos de observación, autoevaluación y registro sistemático, permitiendo contrastar los datos obtenidos y adaptar mi intervención educativa cuando sea necesario.</span></p>
+<p><strong><span style="font-family: 'courier new', courier, monospace;">1. RÚBRICA DE EVALUACIÓN DEL PRODUCTO FINAL (RAP)</span></strong><br /><span style="font-family: 'courier new', courier, monospace;">⇢¿Cuándo la utilizaré?</span><br /><span style="font-family: 'courier new', courier, monospace;">Durante la sesión 7, cuando el alumnado presente su RAP sobre alimentación saludable.</span></p>
+<p><img src="{{context_path}}/content/resources/ChatGPT Image 9 may 2026, 16_38_08.png" width="785" height="523" alt="" /></p>
+<p><strong><span style="font-family: 'courier new', courier, monospace;">2. DIANA DE AUTOEVALUACIÓN (SABELOTODO EMOCIONAL)</span></strong><br /><span style="font-family: 'courier new', courier, monospace;">⇢ ¿Cuándo la utilizaré?</span><br /><span style="font-family: 'courier new', courier, monospace;">En la sesión 8, durante la asamblea final.</span></p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-05-04 a las 19.05.45.png" width="506" height="363" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><strong><span style="font-family: 'courier new', courier, monospace;">3. LISTA DE COTEJO DE OBSERVACIÓN DIARIA</span></strong><br /><span style="font-family: 'courier new', courier, monospace;">⇢¿Cuándo la utilizaré?</span><br /><span style="font-family: 'courier new', courier, monospace;">A lo largo de todas las sesiones.</span></p>
+<p><span style="font-family: 'courier new', courier, monospace;"><img src="{{context_path}}/content/resources/ChatGPT Image 9 may 2026, 16_41_41.png" width="566" height="377" alt="" /></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778337435233-eccg55a3g","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: left;\"><strong><span style=\"font-family: 'courier new', courier, monospace;\">EVALUACIÓN DEL PROYECTO: “SOMOS LO QUE COMEMOS”</span></strong><br /><span style=\"font-family: 'courier new', courier, monospace;\">Durante esta Situación de Aprendizaje utilizaré diferentes técnicas e instrumentos de evaluación con el objetivo de recoger información desde distintas perspectivas, favoreciendo una evaluación global, inclusiva y ajustada a las características de mi alumnado.</span></p>\n<p><span style=\"font-family: 'courier new', courier, monospace;\">Dado que trabajo con alumnado de 2º de Primaria, incluyendo alumnado con necesidades específicas de apoyo educativo y un alumno con TEA, combinaré instrumentos de observación, autoevaluación y registro sistemático, permitiendo contrastar los datos obtenidos y adaptar mi intervención educativa cuando sea necesario.</span></p>\n<p><strong><span style=\"font-family: 'courier new', courier, monospace;\">1. RÚBRICA DE EVALUACIÓN DEL PRODUCTO FINAL (RAP)</span></strong><br /><span style=\"font-family: 'courier new', courier, monospace;\">⇢¿Cuándo la utilizaré?</span><br /><span style=\"font-family: 'courier new', courier, monospace;\">Durante la sesión 7, cuando el alumnado presente su RAP sobre alimentación saludable.</span></p>\n<p><img src=\"{{context_path}}/content/resources/ChatGPT Image 9 may 2026, 16_38_08.png\" width=\"785\" height=\"523\" alt=\"\" /></p>\n<p><strong><span style=\"font-family: 'courier new', courier, monospace;\">2. DIANA DE AUTOEVALUACIÓN (SABELOTODO EMOCIONAL)</span></strong><br /><span style=\"font-family: 'courier new', courier, monospace;\">⇢ ¿Cuándo la utilizaré?</span><br /><span style=\"font-family: 'courier new', courier, monospace;\">En la sesión 8, durante la asamblea final.</span></p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-05-04 a las 19.05.45.png\" width=\"506\" height=\"363\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><strong><span style=\"font-family: 'courier new', courier, monospace;\">3. LISTA DE COTEJO DE OBSERVACIÓN DIARIA</span></strong><br /><span style=\"font-family: 'courier new', courier, monospace;\">⇢¿Cuándo la utilizaré?</span><br /><span style=\"font-family: 'courier new', courier, monospace;\">A lo largo de todas las sesiones.</span></p>\n<p><span style=\"font-family: 'courier new', courier, monospace;\"><img src=\"{{context_path}}/content/resources/ChatGPT Image 9 may 2026, 16_41_41.png\" width=\"566\" height=\"377\" alt=\"\" /></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778338193730-dzgko6fc1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778338210487-7hozpqsy8</odePageId>
+  <odeParentPageId>page-1778338193730-dzgko6fc1</odeParentPageId>
+  <pageName>EXPLICACIÓN VISUAL DEL PROYECTO</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>EXPLICACIÓN VISUAL DEL PROYECTO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778338210487-7hozpqsy8</odePageId>
+      <odeBlockId>block-1778338212256-t8fr9ve2y</odeBlockId>
+      <blockName>GUÍA DIDÁCTICA VISUAL</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778338210487-7hozpqsy8</odePageId>
+          <odeBlockId>block-1778338212256-t8fr9ve2y</odeBlockId>
+          <odeIdeviceId>idevice-1778338212255-prvy5tpyp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/ChatGPT Image 9 may 2026, 16_50_57.png" width="1024" height="1536" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778338212255-prvy5tpyp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/ChatGPT Image 9 may 2026, 16_50_57.png\" width=\"1024\" height=\"1536\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778338324637-0d409ccpr</odePageId>
+  <odeParentPageId>page-1778338193730-dzgko6fc1</odeParentPageId>
+  <pageName>TAREAS &lt;--&gt; CRITERIOS DE EVALUACIÓN</pageName>
+  <odeNavStructureOrder>12</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TAREAS &lt;--&gt; CRITERIOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778338324637-0d409ccpr</odePageId>
+      <odeBlockId>block-1778338466459-9evmwwmux</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778338324637-0d409ccpr</odePageId>
+          <odeBlockId>block-1778338466459-9evmwwmux</odeBlockId>
+          <odeIdeviceId>idevice-1778338466458-fpyfmp77o</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>“A continuación, se presenta la relación entre las tareas del proyecto, los criterios de evaluación, la organización del aula y los recursos digitales empleados durante la intervención.”</p>
+<p><img src="{{context_path}}/content/resources/ChatGPT Image 9 may 2026, 16_56_19.png" width="1536" height="1024" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778338466458-fpyfmp77o","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>“A continuación, se presenta la relación entre las tareas del proyecto, los criterios de evaluación, la organización del aula y los recursos digitales empleados durante la intervención.”</p>\n<p><img src=\"{{context_path}}/content/resources/ChatGPT Image 9 may 2026, 16_56_19.png\" width=\"1536\" height=\"1024\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778338635878-pks98kim6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRÉDITOS</pageName>
+  <odeNavStructureOrder>13</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778338635878-pks98kim6</odePageId>
+      <odeBlockId>block-1778338695684-fr1c3kv73</odeBlockId>
+      <blockName>© CRÉDITOS</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778338635878-pks98kim6</odePageId>
+          <odeBlockId>block-1778338695684-fr1c3kv73</odeBlockId>
+          <odeIdeviceId>idevice-1778338695682-eg91zu2n7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li><strong><span style="font-family: 'courier new', courier, monospace;">Autoría</span></strong><br /><span style="font-family: 'courier new', courier, monospace;">SILVIA RICO CID (AÑO 2026)</span><span style="font-family: 'courier new', courier, monospace;"></span></li>
+<li><strong><span style="font-family: 'courier new', courier, monospace;">Descripción del recurso</span></strong><br /><span style="font-family: 'courier new', courier, monospace;">Proyecto interdisciplinar dirigido a alumnado de 2º de Educación Primaria, diseñado para trabajar la alimentación saludable, la inclusión educativa y el desarrollo de la competencia digital a través de la creación colaborativa de un RAP.</span></li>
+</ul>
+<p><span style="font-family: 'courier new', courier, monospace;">🔓<strong> Licencia de uso</strong></span><br /><span style="font-family: 'courier new', courier, monospace;">Este recurso se comparte bajo licencia Creative Commons CC BY-NC-SA 4.0, permitiendo su uso, adaptación y compartición con fines educativos, reconociendo siempre la autoría y sin fines comerciales.</span></p>
+<p><span style="font-family: 'courier new', courier, monospace;">🌐 <strong>Herramienta de creación</strong></span><br /><span style="font-family: 'courier new', courier, monospace;">El recurso ha sido elaborado mediante eXeLearning.</span></p>
+<p><span style="font-family: 'courier new', courier, monospace;">⬇ <strong>Descarga del archivo editable</strong></span><br /><span style="font-family: 'courier new', courier, monospace;">Aquí podrás descargar la versión editable del proyecto para reutilizarla o adaptarla en otros contextos educativos.</span></p>
+<p><a href="{{context_path}}/content/resources/somos-lo-que-comemos (4).elpx" title="somos-lo-que-comemos (4).elpx">SOMOS LO QUE COMEMOS</a></p>
+<p style="padding-left: 320px;"><img src="{{context_path}}/content/resources/ChatGPT Image 9 may 2026, 17_04_39.png" width="357" height="201" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778338695682-eg91zu2n7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li><strong><span style=\"font-family: 'courier new', courier, monospace;\">Autoría</span></strong><br /><span style=\"font-family: 'courier new', courier, monospace;\">SILVIA RICO CID (AÑO 2026)</span><span style=\"font-family: 'courier new', courier, monospace;\"></span></li>\n<li><strong><span style=\"font-family: 'courier new', courier, monospace;\">Descripción del recurso</span></strong><br /><span style=\"font-family: 'courier new', courier, monospace;\">Proyecto interdisciplinar dirigido a alumnado de 2º de Educación Primaria, diseñado para trabajar la alimentación saludable, la inclusión educativa y el desarrollo de la competencia digital a través de la creación colaborativa de un RAP.</span></li>\n</ul>\n<p><span style=\"font-family: 'courier new', courier, monospace;\">🔓<strong> Licencia de uso</strong></span><br /><span style=\"font-family: 'courier new', courier, monospace;\">Este recurso se comparte bajo licencia Creative Commons CC BY-NC-SA 4.0, permitiendo su uso, adaptación y compartición con fines educativos, reconociendo siempre la autoría y sin fines comerciales.</span></p>\n<p><span style=\"font-family: 'courier new', courier, monospace;\">🌐 <strong>Herramienta de creación</strong></span><br /><span style=\"font-family: 'courier new', courier, monospace;\">El recurso ha sido elaborado mediante eXeLearning.</span></p>\n<p><span style=\"font-family: 'courier new', courier, monospace;\">⬇ <strong>Descarga del archivo editable</strong></span><br /><span style=\"font-family: 'courier new', courier, monospace;\">Aquí podrás descargar la versión editable del proyecto para reutilizarla o adaptarla en otros contextos educativos.</span></p>\n<p><a href=\"{{context_path}}/content/resources/somos-lo-que-comemos (4).elpx\" title=\"somos-lo-que-comemos (4).elpx\">SOMOS LO QUE COMEMOS</a></p>\n<p style=\"padding-left: 320px;\"><img src=\"{{context_path}}/content/resources/ChatGPT Image 9 may 2026, 17_04_39.png\" width=\"357\" height=\"201\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
